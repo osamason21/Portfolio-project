@@ -235,4 +235,10 @@ public class LivingStack1L<T> extends LivingStackSecondary<T> {
 
     }
 
+    @Override
+    public T top() {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'top'");
+    }
+
 }

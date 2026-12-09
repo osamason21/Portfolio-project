@@ -1,6 +1,11 @@
 
+import static org.junit.Assert.assertEquals;
+
+import org.junit.Test;
+
 import livingstack.LivingStack;
 import livingstack.LivingStack1L;
+
 
 public class LivingStack1LTest {
 
@@ -11,7 +16,7 @@ public class LivingStack1LTest {
 
         boolean isEmpty = yahoos.isEmpty();
 
-        asserEquals(true, isEmpty);
+        assertEquals(true, isEmpty);
 
     }
 
