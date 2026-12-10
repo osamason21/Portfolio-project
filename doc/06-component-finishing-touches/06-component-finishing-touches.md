@@ -1,8 +1,8 @@
 # Portfolio Part 6: Finishing Touches
 
-- **Name**: <!-- TODO: fill with first and last name (e.g., Brutus Buckeye) and delete this comment -->
-- **Dot Number**: <!-- TODO: fill with OSU dot number (e.g., buckeye.17) and delete this comment -->
-- **Due Date**: <!-- TODO: fill out with due date and time (e.g., 10/17 @ 3:10 PM EST) and delete this comment -->
+- **Name**:  Osama Almansour
+- **Dot Number**:almansour.14
+- **Due Date**: 12/9/26
 
 ## Assignment Overview
 
@@ -307,37 +307,51 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I feel like this project helped us in understanding how the abstraction
+is layered when dealing with real world software/ like it taught us the actual purpose of using classes
+instead of just throwing at us that classes just work the way they work. it made it clearer on how objects are made from classes
+and how you can mutate and instantiate those objects with said methods in the class. It really helps you better understand OOP
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+Yes it did it made it clearer to understand how objects work underneath the hood.
+When I took software 1 it was a bit unclear with how a naturalnumber object works under the hood
+or any data structure that we took in sw1. With the portfolio project it made me pay close attention to how the
+dots connect and made it clearer to me how OOP works instead of just implementing methods in the stack or queue without understanding
+how the methods actually are able to function
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+I feel like software development can be incredibly complicated if not organized properly
+and its really facinating how we found optimal ways to organize the code that we write.
+my perspective on software development changed alot it changed the way that I think about code.
+I now think about code as methods working together to make an object able to function properly while connecting these methods with classes
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
 > However, there are plenty of other skills you may have picked up through
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
+I did not really go that much outside of what i learned from software 1 and 2
+I applied the ideas that i learned from class and did my own modifications to them
+for an example I learned that you could make a stack from a double linked list
+and I used that to my advantage and made an object type that manipulates the elements
+in the list based on the state of another object inside of the class.
 
-<!-- TODO: discuss -->
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+one skill that I think I picked up is the ability to make my own object from scratch.
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
